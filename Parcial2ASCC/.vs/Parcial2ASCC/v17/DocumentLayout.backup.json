@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cadparcial2ascc\\migrations\\20251031234546_inicialparcial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|solutionrelative:cadparcial2ascc\\migrations\\20251031234546_inicialparcial2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cadparcial2ascc\\entities\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|solutionrelative:cadparcial2ascc\\entities\\programa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cadparcial2ascc\\entities\\canal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|solutionrelative:cadparcial2ascc\\entities\\canal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cpparcial2ascc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|solutionrelative:cpparcial2ascc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\cpparcial2ascc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|solutionrelative:cpparcial2ascc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cpparcial2ascc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|solutionrelative:cpparcial2ascc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cpparcial2ascc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3691D5BC-234F-4E86-BE48-9F5C1D63AACD}|CpParcial2ASCC\\CpParcial2ASCC.csproj|solutionrelative:cpparcial2ascc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cadparcial2ascc\\parcial2contextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|solutionrelative:cadparcial2ascc\\parcial2contextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|c:\\sole\\aproyecto final 457\\parcial2ascc\\cadparcial2ascc\\parcial2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786DB911-5D47-4DA8-A756-ECDBDA58F7DB}|CadParcial2ASCC\\CadParcial2ASCC.csproj|solutionrelative:cadparcial2ascc\\parcial2context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251031234546_InicialParcial2.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Migrations\\20251031234546_InicialParcial2.cs",
+              "RelativeDocumentMoniker": "CadParcial2ASCC\\Migrations\\20251031234546_InicialParcial2.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Migrations\\20251031234546_InicialParcial2.cs",
+              "RelativeToolTip": "CadParcial2ASCC\\Migrations\\20251031234546_InicialParcial2.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAwwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T23:45:47.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Parcial2ContextFactory.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Parcial2ContextFactory.cs",
+              "RelativeDocumentMoniker": "CadParcial2ASCC\\Parcial2ContextFactory.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Parcial2ContextFactory.cs",
+              "RelativeToolTip": "CadParcial2ASCC\\Parcial2ContextFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:56:14.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Form1.cs",
+              "RelativeDocumentMoniker": "CpParcial2ASCC\\Form1.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Form1.cs",
+              "RelativeToolTip": "CpParcial2ASCC\\Form1.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAAYwD8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:45:11.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "CpParcial2ASCC\\Form1.Designer.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Form1.Designer.cs",
+              "RelativeToolTip": "CpParcial2ASCC\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:43:30.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Form1.cs",
+              "RelativeDocumentMoniker": "CpParcial2ASCC\\Form1.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "CpParcial2ASCC\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:43:21.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Program.cs",
+              "RelativeDocumentMoniker": "CpParcial2ASCC\\Program.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CpParcial2ASCC\\Program.cs",
+              "RelativeToolTip": "CpParcial2ASCC\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAwwB8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:30:09.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Parcial2Context.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Parcial2Context.cs",
+              "RelativeDocumentMoniker": "CadParcial2ASCC\\Parcial2Context.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Parcial2Context.cs",
+              "RelativeToolTip": "CadParcial2ASCC\\Parcial2Context.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAwwDkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:26:33.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Programa.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Entities\\Programa.cs",
+              "RelativeDocumentMoniker": "CadParcial2ASCC\\Entities\\Programa.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Entities\\Programa.cs",
+              "RelativeToolTip": "CadParcial2ASCC\\Entities\\Programa.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:22:01.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Canal.cs",
+              "DocumentMoniker": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Entities\\Canal.cs",
+              "RelativeDocumentMoniker": "CadParcial2ASCC\\Entities\\Canal.cs",
+              "ToolTip": "C:\\Sole\\APROYECTO FINAL 457\\Parcial2ASCC\\CadParcial2ASCC\\Entities\\Canal.cs",
+              "RelativeToolTip": "CadParcial2ASCC\\Entities\\Canal.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-31T20:21:43.74Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

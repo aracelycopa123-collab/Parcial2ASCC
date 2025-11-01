@@ -1,0 +1,14 @@
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\bin\Debug\net9.0\CadParcial2ASCC.deps.json
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\bin\Debug\net9.0\CadParcial2ASCC.runtimeconfig.json
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\bin\Debug\net9.0\CadParcial2ASCC.dll
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\bin\Debug\net9.0\CadParcial2ASCC.pdb
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.csproj.AssemblyReference.cache
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.AssemblyInfoInputs.cache
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.AssemblyInfo.cs
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.csproj.CoreCompileInputs.cache
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.dll
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\refint\CadParcial2ASCC.dll
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.pdb
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\CadParcial2ASCC.genruntimeconfig.cache
+C:\Sole\APROYECTO FINAL 457\Parcial2ASCC\CadParcial2ASCC\obj\Debug\net9.0\ref\CadParcial2ASCC.dll
